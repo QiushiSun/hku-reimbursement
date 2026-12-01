@@ -1,0 +1,25 @@
+{
+  "form_template": "template.xlsx",
+  "form_xlsx": "application.xlsx",
+  "form_pdf": "application.pdf",
+  "supporting_pdf": "supporting-documents.pdf",
+  "invoice_zip": "invoices.zip",
+  "pdf_title": "示例采购报销附件（虚构数据）",
+  "checkboxes_on": ["办公费", "对私转账", "银行转账"],
+  "remark": "示例采购，使用前请按实际资料填写。",
+  "groups": [
+    {
+      "n": 1,
+      "date": "待补",
+      "qty": 2,
+      "unit_price": "50.00",
+      "amount": "100.00",
+      "desc": "示例办公耗材（虚构数据）",
+      "invoice_line": "支付记录和发票待补",
+      "title": "示例办公耗材",
+      "orders": ["office-supplies/order.png"],
+      "payment": null,
+      "invoice": null
+    }
+  ]
+}

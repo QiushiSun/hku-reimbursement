@@ -1,0 +1,52 @@
+{
+  "base_dir": ".",
+  "out_prefix": "Example_Departmental",
+  "title": "Example HKU Departmental Reimbursement",
+  "subtitle": "Synthetic configuration example; replace all entries before use",
+  "claimant": "Example Claimant",
+  "rates": {
+    "USD": 7.8,
+    "RMB": 1.15,
+    "HKD": 1
+  },
+  "payee": [],
+  "notes": [
+    "<b>Example only.</b> These rates and amounts are illustrative, not approved claim rates."
+  ],
+  "merged_include_cover": false,
+  "image_compress": {"dpi": 150, "quality": 85},
+  "prepend_docs": [
+    {
+      "label": "Attendance - Letter",
+      "file": "attendance-letter.pdf",
+      "pages": "all"
+    }
+  ],
+  "groups": [
+    {
+      "group": "Registration",
+      "lines": [
+        {
+          "desc": "Example registration fee",
+          "date": "2026-01-10",
+          "currency": "USD",
+          "amount": 100.0,
+          "basis": "Illustrative USD rate; replace with the confirmed rate",
+          "docs": [
+            {
+              "label": "Registration - Invoice",
+              "file": "registration/invoice.pdf",
+              "pages": "all"
+            },
+            {
+              "label": "Registration - Payment",
+              "file": "registration/payment.png",
+              "pages": "image",
+              "compress": {"dpi": 200, "quality": 92}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

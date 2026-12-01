@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local claim data, generated documents, and credentials.
+claims/
+tmp/
+output/
+.env
+.env.*
+!.env.example
+~$*
+*.pdf
+*.xlsx
+*.xls
+*.png
+*.PNG
+*.jpg
+*.jpeg
+*.zip
+reimbursement_manifest.json
